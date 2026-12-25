@@ -1,0 +1,4 @@
+Test Case,Input,Expected Result,Observed Result,Status
+Normal Data,24 valid products,All 24 products should display,24 products displayed,Pass
+Empty Data,Empty array [],No products found message should display,No products found message displayed,Pass
+Invalid Data,First product price -94,Invalid product data at item 1,Invalid product data at item 1 displayed,Pass
